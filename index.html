@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vaibhavi Paturde | AI & ML Student Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Vaibhavi Paturde, second-year B.Tech CSE (AI & ML) student at PCCOE, Pune."
+    />
+
+    <!-- Google Fonts: Poppins (headings) & Inter (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Skip link for keyboard accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header & Navigation -->
+    <header class="site-header" id="top">
+      <div class="container nav-container">
+        <a href="#home" class="brand" aria-label="Vaibhavi Paturde Home">
+          <span class="monogram">VP</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#achievements" class="nav-link">Achievements</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ==================== HERO SECTION ==================== -->
+      <section id="home" class="hero section">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <p class="eyebrow">Hello, I'm</p>
+            <!-- Edit your name or role here -->
+            <h1 class="hero-title">Vaibhavi Paturde</h1>
+            <p class="hero-subtitle">
+              AI & ML Student | Aspiring Software Developer
+            </p>
+            <p class="hero-intro">
+              I’m a second-year Computer Science student at PCCOE, Pune who
+              enjoys turning ideas into practical AI and software projects.
+              Right now, I’m expanding into web development while continuing to
+              explore machine learning.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+          </div>
+
+          <!-- Lightweight Abstract Network SVG Graphic -->
+          <div class="hero-visual reveal" aria-hidden="true">
+            <svg
+              viewBox="0 0 420 420"
+              class="network-svg"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <defs>
+                <linearGradient
+                  id="netGrad"
+                  x1="0%"
+                  y1="0%"
+                  x2="100%"
+                  y2="100%"
+                >
+                  <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.7" />
+                  <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.7" />
+                </linearGradient>
+                <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#818cf8" stop-opacity="0.45" />
+                  <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+
+              <!-- Soft background glow circle -->
+              <circle cx="210" cy="210" r="150" fill="url(#nodeGlow)" />
+
+              <!-- Connection lines -->
+              <g
+                stroke="url(#netGrad)"
+                stroke-width="1.2"
+                stroke-opacity="0.45"
+              >
+                <line x1="110" y1="95" x2="215" y2="130" />
+                <line x1="215" y1="130" x2="320" y2="90" />
+                <line x1="215" y1="130" x2="275" y2="225" />
+                <line x1="215" y1="130" x2="145" y2="215" />
+                <line x1="110" y1="95" x2="145" y2="215" />
+                <line x1="320" y1="90" x2="345" y2="195" />
+                <line x1="345" y1="195" x2="275" y2="225" />
+                <line x1="145" y1="215" x2="275" y2="225" />
+                <line x1="145" y1="215" x2="100" y2="310" />
+                <line x1="145" y1="215" x2="210" y2="335" />
+                <line x1="275" y1="225" x2="210" y2="335" />
+                <line x1="275" y1="225" x2="325" y2="310" />
+                <line x1="210" y1="335" x2="325" y2="310" />
+                <line x1="100" y1="310" x2="210" y2="335" />
+                <line x1="345" y1="195" x2="325" y2="310" />
+              </g>
+
+              <!-- Subtle orbital rings -->
+              <circle
+                cx="210"
+                cy="210"
+                r="118"
+                fill="none"
+                stroke="#60a5fa"
+                stroke-opacity="0.12"
+                stroke-dasharray="4 6"
+              />
+              <circle
+                cx="210"
+                cy="210"
+                r="168"
+                fill="none"
+                stroke="#a78bfa"
+                stroke-opacity="0.1"
+              />
+
+              <!-- Nodes -->
+              <g class="nodes">
+                <circle cx="110" cy="95" r="5" fill="#60a5fa" />
+                <circle cx="215" cy="130" r="7" fill="#a78bfa" />
+                <circle cx="320" cy="90" r="4.5" fill="#60a5fa" />
+                <circle cx="145" cy="215" r="6" fill="#60a5fa" />
+                <circle cx="275" cy="225" r="8" fill="#818cf8" />
+                <circle cx="345" cy="195" r="4" fill="#a78bfa" />
+                <circle cx="100" cy="310" r="4.5" fill="#a78bfa" />
+                <circle cx="210" cy="335" r="6" fill="#60a5fa" />
+                <circle cx="325" cy="310" r="5" fill="#818cf8" />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT SECTION ==================== -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">
+              A quick snapshot of my background and what I’m focusing on.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text reveal">
+              <!-- Edit your personal introduction here -->
+              <p>
+                I am currently in my second year of B.Tech in Computer Science
+                and Engineering (Artificial Intelligence and Machine Learning).
+                I enjoy learning how intelligent systems work behind the scenes
+                and applying that knowledge to build useful software.
+              </p>
+              <p>
+                Alongside AI and ML, I am developing my foundation in web
+                development through hands-on practice and my internship with
+                InAmigos Foundation. My goal is to keep building reliable
+                projects, strengthen my problem-solving skills, and grow into a
+                well-rounded software developer.
+              </p>
+            </div>
+
+            <div class="about-side reveal">
+              <!-- Make sure your photo in the assets folder is named profile.jpg (or update the filename below) -->
+              <img
+                src="assets/profile.jpg"
+                alt="Vaibhavi Paturde"
+                class="profile-photo"
+              />
+
+              <aside class="edu-card" aria-label="Education details">
+                <div class="edu-badge">Education</div>
+                <h3>Pimpri Chinchwad College of Engineering (PCCOE), Pune</h3>
+                <p class="edu-degree">
+                  B.Tech in Computer Science and Engineering
+                </p>
+                <p class="edu-spec">
+                  Specialization: Artificial Intelligence & Machine Learning
+                </p>
+                <p class="edu-meta">Second Year Undergraduate</p>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SKILLS SECTION ==================== -->
+      <section id="skills" class="section section-alt">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2 class="section-title">Skills</h2>
+            <p class="section-subtitle">
+              Technologies I work with and the ones I’m actively learning.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <!-- Programming -->
+            <div class="skill-card reveal">
+              <div class="skill-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3>Programming</h3>
+              <ul class="tag-list">
+                <li class="tag">Python</li>
+                <li class="tag">Java</li>
+                <li class="tag">C++</li>
+                <li class="tag">SQL</li>
+              </ul>
+            </div>
+
+            <!-- AI & ML -->
+            <div class="skill-card reveal">
+              <div class="skill-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path
+                    d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"
+                  ></path>
+                </svg>
+              </div>
+              <h3>AI & ML</h3>
+              <ul class="tag-list">
+                <li class="tag">Machine Learning</li>
+                <li class="tag">Prompt Engineering</li>
+              </ul>
+            </div>
+
+            <!-- Web Development -->
+            <div class="skill-card reveal">
+              <div class="skill-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <h3>Web Development</h3>
+              <p class="learning-note">Currently learning</p>
+              <ul class="tag-list">
+                <li class="tag tag-learning">HTML</li>
+                <li class="tag tag-learning">CSS</li>
+                <li class="tag tag-learning">JavaScript</li>
+              </ul>
+            </div>
+
+            <!-- Tools -->
+            <div class="skill-card reveal">
+              <div class="skill-icon" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="6" y1="3" x2="6" y2="15"></line>
+                  <circle cx="18" cy="6" r="3"></circle>
+                  <circle cx="6" cy="18" r="3"></circle>
+                  <path d="M18 9a9 9 0 0 1-9 9"></path>
+                </svg>
+              </div>
+              <h3>Tools</h3>
+              <ul class="tag-list">
+                <li class="tag">Git</li>
+                <li class="tag">GitHub</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PROJECTS SECTION ==================== -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">
+              Selected projects exploring AI, retrieval systems, and machine
+              learning.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1: Energy AI Chatbot -->
+            <article class="project-card reveal">
+              <!-- Original illustration (not a screenshot) -->
+              <div class="project-visual visual-chat" aria-hidden="true">
+                <div class="visual-label">Concept illustration</div>
+                <div class="chat-mockup">
+                  <div class="chat-bubble bubble-user"></div>
+                  <div class="chat-bubble bubble-bot">
+                    <span class="dot"></span><span class="dot"></span
+                    ><span class="dot"></span>
+                  </div>
+                  <div class="chat-bubble bubble-bot-long"></div>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3>Energy AI Chatbot</h3>
+                <p>
+                  A retrieval-augmented chatbot designed to answer
+                  energy-related questions using relevant context retrieved from
+                  a vector database.
+                </p>
+                <ul class="tech-stack">
+                  <li>Llama 3.3</li>
+                  <li>Groq</li>
+                  <li>ChromaDB</li>
+                </ul>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/vaibhavipaturde964-ops/energy-chatbot"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline"
+                  >
+                    View on GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: Smart Bioacoustic Forest Monitoring -->
+            <article class="project-card reveal">
+              <!-- Original audio waveform illustration (not a screenshot) -->
+              <div class="project-visual visual-wave" aria-hidden="true">
+                <div class="visual-label">Concept illustration</div>
+                <div class="waveform">
+                  <span style="height: 22%"></span>
+                  <span style="height: 45%"></span>
+                  <span style="height: 75%"></span>
+                  <span style="height: 38%"></span>
+                  <span style="height: 92%"></span>
+                  <span style="height: 60%"></span>
+                  <span style="height: 85%"></span>
+                  <span style="height: 40%"></span>
+                  <span style="height: 68%"></span>
+                  <span style="height: 30%"></span>
+                  <span style="height: 55%"></span>
+                  <span style="height: 25%"></span>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3>Smart Bioacoustic Forest Monitoring</h3>
+                <p>
+                  An ML-based project that analyzes animal sounds to support
+                  forest safety monitoring, combining audio classification with
+                  location-based alerts.
+                </p>
+                <ul class="tech-stack">
+                  <li>Machine Learning</li>
+                  <li>Audio Classification</li>
+                  <li>Location Alerts</li>
+                </ul>
+                <div class="project-links">
+                  <span class="project-note"
+                    >Repository not publicly linked</span
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ACHIEVEMENTS SECTION ==================== -->
+      <section id="achievements" class="section section-alt">
+        <div class="container">
+          <div class="section-header reveal">
+            <h2 class="section-title">Achievements & Workshops</h2>
+            <p class="section-subtitle">
+              Highlights from competitions and hands-on learning events.
+            </p>
+          </div>
+
+          <ol class="timeline reveal">
+            <li class="timeline-item">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <span class="timeline-tag">Competition</span>
+                <h3>Runner-up — ML Project Track, YRC CEP</h3>
+                <p>
+                  Recognized as runner-up in the machine learning project track
+                  for presenting our applied ML work.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <span class="timeline-tag">Workshop</span>
+                <h3>AI Odyssey: LLM Design Workshop</h3>
+                <p>
+                  Completed a four-day workshop focused on large language model
+                  design, culminating in a mini hackathon.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ==================== CONTACT SECTION ==================== -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="contact-card reveal">
+            <h2>Get in Touch</h2>
+            <p>
+              I’m always open to connecting with fellow students, mentors, and
+              developers to talk about AI, web development, or project
+              collaborations.
+            </p>
+
+            <div class="contact-links">
+              <!-- GitHub (Ready to use) -->
+              <a
+                href="https://github.com/vaibhavipaturde964-ops"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-item"
+              >
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value"
+                  >github.com/vaibhavipaturde964-ops</span
+                >
+              </a>
+
+              <!-- TODO: Replace href and text below with your actual LinkedIn profile URL -->
+              <a
+                href="https://www.linkedin.com/in/vaibhavi-paturde-422262404"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-item placeholder-item"
+              >
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value"
+                  >https://www.linkedin.com/in/vaibhavi-paturde-422262404</span
+                >
+              </a>
+
+              <!-- TODO: Replace href and text below with your professional email address -->
+              <a
+                href="mailto:vaibhavipaturde964@gmail.com"
+                class="contact-item placeholder-item"
+              >
+                <span class="contact-label">Email</span>
+                <span class="contact-value">vaibhavipaturde964@gmail.com</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>Vaibhavi Paturde</p>
+        <p class="copyright">
+          © <span id="year">2026</span> Vaibhavi Paturde. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

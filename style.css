@@ -1348,3 +1348,19 @@ button {
     text-align: center;
   }
 }
+.hero-title {
+  font-size: clamp(4rem, 8vw, 6.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.07em;
+}
+
+.name-highlight {
+  background: var(--gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero-intro {
+  font-size: 0.95rem;
+}
